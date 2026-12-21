@@ -1,0 +1,661 @@
+/* ==========================
+   GENERAL WEBSITE SETTINGS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: #100e0e;
+    color: #f5eee5;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    transition: 0.3s ease;
+}
+
+/* ==========================
+   HEADER AND NAVIGATION
+========================== */
+
+.header {
+    min-height: 82px;
+    padding: 10px 5%;
+    background: #1b1112;
+    border-bottom: 1px solid #a77b42;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #e8bd77;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #d4aa6a;
+}
+
+.brand small {
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    color: #eee3d6;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 8px 0;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e8bd77;
+    border-bottom: 2px solid #e8bd77;
+}
+
+.menu-toggle {
+    display: none;
+    color: #e8bd77;
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.gold-button,
+.outline-button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px 7px 0 0;
+    border: 1px solid #d4aa6a;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.gold-button {
+    color: #171112;
+    background: #d4aa6a;
+}
+
+.gold-button:hover {
+    background: #f3d6a1;
+    transform: translateY(-3px);
+}
+
+.outline-button {
+    color: #e8bd77;
+    background: transparent;
+}
+
+.outline-button:hover {
+    background: #e8bd77;
+    color: #171112;
+}
+
+.text-link {
+    display: inline-block;
+    color: #e8bd77;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.text-link:hover {
+    color: white;
+}
+
+/* ==========================
+   HOME PAGE HERO
+========================== */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #54262d, #281719 55%, #100e0e);
+    border-bottom: 1px solid #805b39;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.eyebrow {
+    color: #e8bd77;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 7vw, 72px);
+    line-height: 1.2;
+    margin: 25px 0;
+    color: #fff7ec;
+}
+
+.hero h1 span {
+    color: #e8bd77;
+}
+
+.gold-line {
+    width: 75px;
+    height: 2px;
+    background: #d4aa6a;
+    margin: 20px auto;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #e8bd77;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #e2d4c8;
+    margin: 15px 0 25px;
+}
+
+/* ==========================
+   PAGE BANNERS
+========================== */
+
+.page-banner {
+    min-height: 300px;
+    padding: 65px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4b2028, #211417, #100e0e);
+    border-bottom: 1px solid #805b39;
+}
+
+.page-banner h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(38px, 6vw, 55px);
+    color: #e8bd77;
+    margin: 10px 0;
+}
+
+.page-banner p:last-child {
+    color: #d6c9be;
+    font-size: 14px;
+}
+
+/* ==========================
+   GENERAL SECTIONS
+========================== */
+
+.section {
+    padding: 75px 7%;
+    background: #100e0e;
+}
+
+.dark-section {
+    background: #191415;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: #e8bd77;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 42px);
+    margin-top: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #bfb2a8;
+    font-size: 13px;
+}
+
+/* ==========================
+   ABOUT AND INTRO
+========================== */
+
+.intro {
+    max-width: 1050px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+
+.intro > img {
+    width: 100%;
+    max-width: 300px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #c69b5d;
+}
+
+.intro > div {
+    flex: 1;
+}
+
+.intro h2,
+.intro h3 {
+    color: #e8bd77;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.intro p {
+    color: #d0c3b8;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.gold-text {
+    color: #e8bd77;
+    margin-top: 15px;
+}
+
+/* ==========================
+   SERVICE CARDS
+========================== */
+
+.card-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    gap: 22px;
+}
+
+.three-columns {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.two-columns {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.service-card {
+    background: #241a1c;
+    border: 1px solid #604735;
+    border-radius: 5px;
+    padding: 30px 22px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: #e8bd77;
+    background: #352124;
+}
+
+.service-icon {
+    font-size: 36px;
+    margin-bottom: 13px;
+}
+
+.service-card h3 {
+    color: #e8bd77;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #cbbeb4;
+    font-size: 13px;
+}
+
+/* ==========================
+   PORTFOLIO
+========================== */
+
+.portfolio-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.portfolio-placeholder {
+    min-height: 240px;
+    background: linear-gradient(145deg, #54252c, #241719);
+    border: 1px solid #805b39;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.portfolio-placeholder:hover {
+    border-color: #e8bd77;
+    transform: scale(1.02);
+}
+
+.portfolio-placeholder span {
+    font-size: 43px;
+    margin-bottom: 15px;
+}
+
+.portfolio-placeholder h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #e8bd77;
+}
+
+.portfolio-placeholder p {
+    color: #c9bdb3;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.portfolio-intro {
+    max-width: 800px;
+    margin: auto;
+    padding: 45px 20px;
+    text-align: center;
+    background: linear-gradient(145deg, #47242a, #211719);
+    border: 1px solid #805b39;
+}
+
+.portfolio-symbol {
+    font-size: 55px;
+}
+
+.portfolio-intro h3 {
+    font-family: Georgia, serif;
+    color: #e8bd77;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+/* ==========================
+   CONTACT
+========================== */
+
+.contact-card {
+    padding: 30px;
+    background: #241a1c;
+    border: 1px solid #604735;
+    border-radius: 5px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #e8bd77;
+    transform: translateY(-5px);
+}
+
+.contact-card h3 {
+    color: #e8bd77;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.contact-card p {
+    color: #d1c3b9;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================
+   CONTACT BANNER
+========================== */
+
+.contact-banner {
+    padding: 65px 20px;
+    text-align: center;
+    background: linear-gradient(120deg, #55262e, #261719);
+    border-top: 1px solid #805b39;
+}
+
+.contact-banner h2 {
+    color: #e8bd77;
+    font-family: Georgia, serif;
+    font-size: 34px;
+}
+
+.contact-banner p {
+    color: #e0d3c8;
+    margin: 12px 0 18px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+    background: #1b1112;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #a77b42;
+}
+
+.footer img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #d4aa6a;
+    margin-bottom: 12px;
+}
+
+.footer h2 {
+    color: #e8bd77;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.footer p {
+    color: #cbbdb3;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 22px 0;
+    flex-wrap: wrap;
+}
+
+.footer-social a {
+    color: #e8bd77;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-social a:hover {
+    color: white;
+}
+
+.copyright {
+    border-top: 1px solid #513b2d;
+    padding-top: 20px;
+}
+
+/* ==========================
+   WHATSAPP FLOATING BUTTON
+========================== */
+
+.whatsapp-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 999;
+    background: #198b50;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    box-shadow: 0 4px 15px #0008;
+}
+
+.whatsapp-float:hover {
+    background: #116b3c;
+}
+
+/* ==========================
+   MOBILE RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 850px) {
+    .header {
+        padding: 10px 3%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .three-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .header {
+        min-height: 70px;
+    }
+
+    .brand {
+        font-size: 16px;
+    }
+
+    .brand img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: #1b1112;
+        flex-direction: column;
+        gap: 15px;
+        border-bottom: 1px solid #a77b42;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .intro {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .intro > img {
+        max-width: 220px;
+    }
+
+    .three-columns,
+    .two-columns,
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner {
+        min-height: 250px;
+    }
+
+    .contact-banner h2 {
+        font-size: 27px;
+    }
+
+    .footer h2 {
+        font-size: 21px;
+    }
+}
